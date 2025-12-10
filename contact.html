@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Enginow - Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="components.css" />
+</head>
+<body>
+
+<header>
+  <div class="nav-wrapper container">
+    <h2 class="logo">Enginow</h2>
+    <input type="checkbox" id="nav-toggle" />
+    <label for="nav-toggle" class="nav-icon">☰</label>
+    <nav class="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section container">
+    <h1 class="h1 page-title">Contact Us</h1>
+    <form class="contact-form" action="https://enginow.in/contact" method="get" aria-label="Contact form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <input type="tel" name="phone" placeholder="Phone Number" pattern="[0-9]{11}" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <div class="btn-row">
+        <button class="btn btn-primary" type="submit">Send Message</button>
+        <a class="btn btn-outline" href="index.html">Cancel</a>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h4>Enginow</h4>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul class="quicklist">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <p class="muted">info@enginow.in</p>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2025 Enginow. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="#top" class="scroll-top" aria-label="Scroll to top">↑</a>
+</body>
+</html>
